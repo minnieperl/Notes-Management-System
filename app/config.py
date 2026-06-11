@@ -17,7 +17,7 @@ class DevelopmentConfig(BaseConfig):
     DEBUG = True
     SQLALCHEMY_DATABASE_URI = os.getenv(
         "DEV_DATABASE_URL",
-        "mysql+pymysql://root:password@localhost/notes_api_dev"
+        "postgresql://localhost/notes_api_dev"
     )
 
 
@@ -25,7 +25,7 @@ class TestingConfig(BaseConfig):
     TESTING = True
     SQLALCHEMY_DATABASE_URI = os.getenv(
         "TEST_DATABASE_URL",
-        "mysql+pymysql://root:password@localhost/notes_api_test"
+        "postgresql://localhost/notes_api_dev""
     )
 
 
